@@ -1,4 +1,4 @@
-# Commands to format datapackage to correct format:
+##  Commands to format datapackage to correct format:
 
 Replace single- with double-quotes:
 
